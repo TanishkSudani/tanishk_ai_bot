@@ -1,6 +1,10 @@
 # 🤖 Tanishk's AI Bot — Multiplatform App
 
-Smart AI Voice Calling & WhatsApp Business Assistant for Android, iOS, and Web (Chrome).
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Built with Flutter](https://img.shields.io/badge/Built%20with-Flutter-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+[![Platforms](https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Web%20%7C%20Windows-informational)](#direct-click-to-run-links)
+
+Smart AI Voice Calling & WhatsApp Business Assistant for Android, iOS, Web (Chrome), and Windows.
 
 ---
 
@@ -25,6 +29,7 @@ Download the ready-to-install Android Release APK directly on your phone:
 ### 🌐 2. Web (Chrome / Edge / Firefox)
 Use the app directly in your desktop or mobile browser without any installation:
 - 🚀 **[Click Here to Open & Run in Browser](https://tanishksudani.github.io/tanishk_ai_bot/)**
+- Or run locally with `flutter run -d chrome --web-port=1000`.
 
 ---
 
@@ -61,12 +66,6 @@ Select your connected iPhone or iOS Simulator in Xcode and press **▶ Run** (or
 
 ---
 
-### 🌐 3. Web (Chrome / Browser)
-Use the app directly in your desktop or mobile browser without any installation:
-- Run locally with `flutter run -d chrome --web-port=1000` or host on GitHub Pages/Firebase.
-
----
-
 ## ✨ Features
 
 - 📞 **Interactive Live AI Voice Calling**: Real-time microphone audio capture, natural conversational responses, and Text-to-Speech (TTS) voice synthesis.
@@ -83,6 +82,11 @@ Use the app directly in your desktop or mobile browser without any installation:
 
 ```text
 tanishk_ai_bot/
+├── .github/
+│   ├── ISSUE_TEMPLATE/        ← Bug report & feature request templates
+│   ├── workflows/build.yml    ← GitHub Actions CI/CD (Android, Web, iOS)
+│   ├── PULL_REQUEST_TEMPLATE.md ← Pull request checklist
+│   └── dependabot.yml         ← Automated dependency updates
 ├── lib/
 │   ├── config/                ← Design tokens, colors & system constants
 │   │   ├── app_colors.dart    ← High-contrast dark theme & neon gradients
@@ -103,6 +107,7 @@ tanishk_ai_bot/
 │   │   ├── live_waveform.dart ← Dynamic reactive audio visualizer
 │   │   ├── live_call_card.dart← Active call monitor widget
 │   │   ├── call_list_tile.dart← Polished call list entry with badges
+│   │   ├── section_header.dart← Consistent section header component
 │   │   └── stat_card.dart     ← Dashboard analytics card
 │   ├── screens/               ← Primary application screens
 │   │   ├── splash_screen.dart ← Animated branding launch
@@ -112,14 +117,23 @@ tanishk_ai_bot/
 │   │   ├── calls_screen.dart  ← Call history with dynamic storage binding
 │   │   ├── chat_screen.dart   ← Call details & transcript review
 │   │   ├── deploy_screen.dart ← Twilio webhook config & live simulator
+│   │   ├── guide_screen.dart  ← Interactive user guide & tutorials
 │   │   └── settings_screen.dart ← AI API credentials & bot identity
 │   └── main.dart              ← Application entry point & service bootstrap
+├── test/                      ← Automated unit & widget tests
+│   ├── call_service_test.dart ← Live call pipeline & multilingual tests
+│   └── widget_test.dart       ← App smoke test
 ├── assets/                    ← Branding assets and icons
 ├── android/                   ← Production Android runner
 ├── ios/                       ← Production iOS runner
 ├── web/                       ← Production Web runner (Chrome)
+├── windows/                   ← Windows desktop runner
 ├── releases/                  ← Compiled release binaries (APK)
 ├── pubspec.yaml               ← Dependencies & metadata
+├── LICENSE                    ← MIT License
+├── CONTRIBUTING.md            ← Contributor guidelines
+├── CODE_OF_CONDUCT.md         ← Community code of conduct
+├── SECURITY.md                ← Security policy & reporting instructions
 └── README.md                  ← Comprehensive project documentation
 ```
 
@@ -141,3 +155,21 @@ flutter run -d chrome
 # Build Android APK
 flutter build apk --release
 ```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md) before opening a pull request or issue.
+
+---
+
+## 🔒 Security
+
+Please do not commit real API keys or report vulnerabilities in public issues. See [SECURITY.md](SECURITY.md) for private disclosure instructions.
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE) — Copyright (c) 2026 Tanishk Sudani.

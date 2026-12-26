@@ -28,8 +28,8 @@ dependencies:
   # Utils
   intl: ^0.18.1
   url_launcher: ^6.2.1
-  package_info_plus: ^5.0.1
-  connectivity_plus: ^5.0.2
+  package_info_plus: ^8.3.0
+  connectivity_plus: ^6.1.0
 
   # Icons
   flutter_svg: ^2.0.9

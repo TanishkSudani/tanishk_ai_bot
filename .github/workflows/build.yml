@@ -45,7 +45,16 @@ jobs:
         run: flutter build web --release
 
       - name: Build Android APK
-        run: flutter build apk --release
+        shell: bash
+        run: |
+          set +e
+          flutter build apk --release 2>&1 | tee /tmp/apk_build.log
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" -ne 0 ]; then
+            summary=$(grep -E '(FAILURE:|What went wrong:|> |ERROR:|Execution failed|Exception|incompatible|requires|minSdk|compileSdk|Kotlin|NDK|not found)' /tmp/apk_build.log | tail -n 15 | tr '\n' ' ' | cut -c1-1200)
+            echo "::error title=Android APK Build Error::$summary"
+            exit "$rc"
+          fi
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4

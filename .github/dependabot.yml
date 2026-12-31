@@ -13,3 +13,14 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    ignore:
+      - dependency-name: "cupertino_icons"
+        versions: [">=2.0.0"]
+      - dependency-name: "google_fonts"
+        versions: [">=7.0.0"]
+      - dependency-name: "intl"
+        versions: [">=0.20.0"]
+      - dependency-name: "url_launcher"
+        versions: [">=6.3.3"]
+      - dependency-name: "connectivity_plus"
+        versions: [">=7.0.0"]

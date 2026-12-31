@@ -18,7 +18,7 @@ dependencies:
   shimmer: ^3.0.0
 
   # HTTP & API
-  http: ^1.1.0
+  http: ^1.7.0
   dio: ^5.3.3
 
   # Storage
